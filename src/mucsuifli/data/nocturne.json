@@ -1,0 +1,14 @@
+{
+  "luminance": 0.081,
+  "chroma": 0.0045,
+  "max_luma_delta": 65,
+  "max_rgb_distance": 241,
+  "dither": 20,
+  "temporal": 0.034,
+  "spatial": 0.15,
+  "passes": 5,
+  "sprite_inks": "0bea78ae0bea782e",
+  "mix_penalty": 105,
+  "blue_penalty": 0.144,
+  "density": 2450
+}

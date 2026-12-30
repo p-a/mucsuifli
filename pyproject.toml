@@ -1,0 +1,21 @@
+[build-system]
+requires = ["scikit-build-core>=0.11"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "mucsuifli"
+version = "0.1.0"
+description = "Interlaced 296 × 200 pictures for the PAL Commodore 64"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=9.1"]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+classifiers = ["Private :: Do Not Upload"]
+
+[project.scripts]
+mucsuifli = "mucsuifli.cli:main"
+
+[tool.scikit-build]
+wheel.packages = ["src/mucsuifli"]
+wheel.py-api = "py3"

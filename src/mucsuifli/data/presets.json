@@ -1,0 +1,51 @@
+{
+  "loud": {
+    "spatial": 0.39,
+    "luma": 0.085,
+    "chroma": 0.00055,
+    "density": 0.45,
+    "max_luma_delta": 210,
+    "mix_penalty": 3,
+    "temporal": 0.998,
+    "colour_weight": 1.12,
+    "passes": 14,
+    "high_contrast": 0.004,
+    "blue": 0.002,
+    "shadow": 0.006,
+    "masking": 0.18,
+    "repetition": 0.12,
+    "horizontal": 0.38
+  },
+  "rich": {
+    "spatial": 0.39,
+    "luma": 0.3,
+    "chroma": 0.0011,
+    "density": 9,
+    "max_luma_delta": 101,
+    "mix_penalty": 33,
+    "temporal": 0.87,
+    "colour_weight": 1.25,
+    "passes": 7,
+    "high_contrast": 0.58,
+    "blue": 0.069,
+    "shadow": 0.17,
+    "masking": 0.5,
+    "repetition": 4.45
+  },
+  "quiet": {
+    "spatial": 0.4,
+    "luma": 0.265,
+    "chroma": 0.001,
+    "density": 8,
+    "max_luma_delta": 65,
+    "mix_penalty": 38,
+    "temporal": 0.88,
+    "colour_weight": 1.2,
+    "passes": 7,
+    "high_contrast": 0.28,
+    "blue": 0.09,
+    "shadow": 0.16,
+    "masking": 0.56,
+    "repetition": 3.4
+  }
+}
